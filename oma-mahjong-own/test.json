@@ -1,0 +1,8 @@
+{
+  "code": 100321,
+  "apk": "OmaTest-100321.apk",
+  "branch": "wip/android-whole-screen-own",
+  "msg": "Merge wip/win-full-screen into the test app branch",
+  "sha": "ba34bea8841b0d4733b724f9b9db4aedc2225f4f",
+  "shell": "s259038bab8c91e22"
+}
